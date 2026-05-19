@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="683.0" prefWidth="1312.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <top>
+      <VBox prefHeight="66.0" prefWidth="1312.0" BorderPane.alignment="CENTER">
+         <children>
+            <MenuBar prefHeight="26.0" prefWidth="100000.0" VBox.vgrow="NEVER">
+              <menus>
+                <Menu mnemonicParsing="false" text="File">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="New Project" />
+                        <MenuItem mnemonicParsing="false" text="New File" />
+                  </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Edit">
+                  <items>
+                        <MenuItem mnemonicParsing="false" text="Undo" />
+                        <MenuItem mnemonicParsing="false" text="Redo" />
+                    <MenuItem mnemonicParsing="false" text="Reset Java Shell" />
+                  </items>
+                </Menu>
+                  <Menu mnemonicParsing="false" text="View">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Full Screen" />
+                    </items>
+                  </Menu>
+                <Menu mnemonicParsing="false" text="Navigate">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="Go to File" />
+                  </items>
+                </Menu>
+                  <Menu mnemonicParsing="false" text="Source">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Format" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Refactor">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Rename" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Run">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Run Project" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Debug">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Debug Project" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Profile">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Project Profile" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Team">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Git" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Tools">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Options" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Windows">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="Projects" />
+                    </items>
+                  </Menu>
+                  <Menu mnemonicParsing="false" text="Help">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="About" />
+                    </items>
+                  </Menu>
+              </menus>
+            </MenuBar>
+            <ToolBar prefHeight="40.0" prefWidth="200.0" VBox.vgrow="NEVER">
+              <items>
+                  <Text opacity="0.41" strokeType="OUTSIDE" strokeWidth="0.0" text=":" />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20002902.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20003021.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20003050.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20003250.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text=" " />
+                  <Text opacity="0.41" strokeType="OUTSIDE" strokeWidth="0.0" text=":" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20003314.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20003630.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="  " />
+                  <Text opacity="0.41" strokeType="OUTSIDE" strokeWidth="0.0" text=":" />
+                  <MenuButton mnemonicParsing="false" text="&lt;default config&gt;         ">
+                    <items>
+                      <MenuItem mnemonicParsing="false" text="&lt;default config&gt;         " />
+                      <MenuItem mnemonicParsing="false" text="release-profile" />
+                    </items>
+                  </MenuButton>
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005405.png" />
+                     </image>
+                  </ImageView>
+                  <Text opacity="0.24" strokeType="OUTSIDE" strokeWidth="0.0" text="▼">
+                     <font>
+                        <Font size="6.0" />
+                     </font></Text>
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005418.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text=" " />
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005436.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text=" " />
+                  <ImageView fitHeight="24.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005509.png" />
+                     </image>
+                  </ImageView>
+                  <Text opacity="0.72" strokeType="OUTSIDE" strokeWidth="0.0" text="▼ ">
+                     <font>
+                        <Font size="6.0" />
+                     </font>
+                  </Text>
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005521.png" />
+                     </image>
+                  </ImageView>
+                  <Text opacity="0.72" strokeType="OUTSIDE" strokeWidth="0.0" text="▼ ">
+                     <font>
+                        <Font size="6.0" />
+                     </font>
+                  </Text>
+                  <ImageView fitHeight="25.0" fitWidth="23.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20005550.png" />
+                     </image>
+                  </ImageView>
+                  <Text opacity="0.72" strokeType="OUTSIDE" strokeWidth="0.0" text="▼">
+                     <font>
+                        <Font size="6.0" />
+                     </font>
+                  </Text>
+                  <Text opacity="0.41" strokeType="OUTSIDE" strokeWidth="0.0" text="  :" />
+                  <ImageView fitHeight="25.0" fitWidth="97.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20014339.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="25.0" fitWidth="24.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20014523.png" />
+                     </image>
+                  </ImageView>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" />
+                  <ImageView fitHeight="25.0" fitWidth="24.0">
+                     <image>
+                        <Image url="@../../../icons/Screenshot%202026-05-19%20014535.png" />
+                     </image>
+                  </ImageView>
+              </items>
+            </ToolBar>
+         </children>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+      </VBox>
+   </top>
+   <left>
+      <TabPane prefHeight="546.0" prefWidth="182.0" tabClosingPolicy="UNAVAILABLE" BorderPane.alignment="CENTER">
+        <tabs>
+          <Tab text="Projects">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <Text layoutX="51.0" layoutY="25.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LabTask6" wrappingWidth="80.72655868530273" />
+                        <Text layoutX="53.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LabTask5" />
+                        <ImageView fitHeight="18.0" fitWidth="19.0" layoutX="18.0" layoutY="15.0">
+                           <image>
+                              <Image url="@../../../icons/Screenshot%202026-05-19%20014959.png" />
+                           </image>
+                        </ImageView>
+                        <Text layoutX="3.0" layoutY="25.0" opacity="0.22" strokeType="OUTSIDE" strokeWidth="0.0" text="&gt;" />
+                        <Text layoutX="4.0" layoutY="58.0" opacity="0.22" strokeType="OUTSIDE" strokeWidth="0.0" text="&gt;" />
+                        <ImageView fitHeight="18.0" fitWidth="19.0" layoutX="19.0" layoutY="47.0">
+                           <image>
+                              <Image url="@../../../icons/Screenshot%202026-05-19%20014959.png" />
+                           </image>
+                        </ImageView>
+                        <Separator layoutX="173.0" layoutY="-20.0" orientation="VERTICAL" prefHeight="610.0" prefWidth="19.0" />
+                     </children></AnchorPane>
+            </content>
+          </Tab>
+            <Tab text="Files">
+              <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <ImageView fitHeight="18.0" fitWidth="19.0" layoutX="20.0" layoutY="12.0">
+                           <image>
+                              <Image url="@../../../icons/Screenshot%202026-05-19%20015243.png" />
+                           </image>
+                        </ImageView>
+                        <Text layoutX="5.0" layoutY="26.0" opacity="0.22" strokeType="OUTSIDE" strokeWidth="0.0" text="&gt;" />
+                        <Text layoutX="54.0" layoutY="26.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LabTask6" wrappingWidth="80.72655868530273" />
+                        <Text layoutX="6.0" layoutY="59.0" opacity="0.22" strokeType="OUTSIDE" strokeWidth="0.0" text="&gt;" />
+                        <ImageView fitHeight="18.0" fitWidth="19.0" layoutX="20.0" layoutY="48.0">
+                           <image>
+                              <Image url="@../../../icons/Screenshot%202026-05-19%20015243.png" />
+                           </image>
+                        </ImageView>
+                        <Text layoutX="58.0" layoutY="61.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LabTask5" />
+                     </children></AnchorPane>
+              </content>
+            </Tab>
+          <Tab text="Services">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="510.0" prefWidth="162.0">
+                     <children>
+                        <Text layoutX="10.0" layoutY="25.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Databases" />
+                        <Text layoutX="11.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Servers" />
+                        <Text layoutX="11.0" layoutY="65.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cloud" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+        </tabs>
+      </TabPane>
+   </left>
+   <center>
+      <VBox prefHeight="198.0" prefWidth="1091.0" BorderPane.alignment="CENTER">
+         <children>
+            <TabPane prefHeight="471.0" prefWidth="1130.0" tabClosingPolicy="UNAVAILABLE">
+              <tabs>
+                  <Tab text="App.java">
+                    <content>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="331.0" prefWidth="1130.0">
+                           <children>
+                              <TextArea layoutX="5.0" prefHeight="448.0" prefWidth="1126.0" />
+                              <VBox layoutY="1.0" prefHeight="444.0" prefWidth="23.0" style="-fx-background-color: #E9E8E2;">
+                                 <children>
+                                    <Label text="  " />
+                                    <Label text="  " />
+                                    <Label alignment="TOP_RIGHT" prefHeight="18.0" prefWidth="36.0" text="1" textAlignment="RIGHT" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="2" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="41.0" text="3" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="4" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="5" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="6" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="38.0" text="7" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="33.0" text="8" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="32.0" text="9" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="10" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="40.0" text="11" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="12" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="13" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="14" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="15" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="16" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="17" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="22.0" text="18" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="19" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="20" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="21" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="22" />
+                                 </children>
+                              </VBox>
+                              <ImageView fitHeight="26.0" fitWidth="640.0" layoutX="6.0" layoutY="3.0">
+                                 <image>
+                                    <Image url="@../../../icons/Screenshot%202026-05-19%20021441.png" />
+                                 </image>
+                              </ImageView>
+                              <TextArea layoutX="23.0" layoutY="27.0" prefHeight="418.0" prefWidth="1107.0" />
+                           </children></AnchorPane>
+                    </content>
+                  </Tab>
+                <Tab text="PrimaryController.java">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <TextArea prefHeight="448.0" prefWidth="1126.0" />
+                              <VBox layoutY="1.0" prefHeight="444.0" prefWidth="23.0" style="-fx-background-color: #E9E8E2;">
+                                 <children>
+                                    <Label text="  " />
+                                    <Label text="  " />
+                                    <Label alignment="TOP_RIGHT" prefHeight="18.0" prefWidth="36.0" text="1" textAlignment="RIGHT" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="2" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="41.0" text="3" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="4" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="5" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="6" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="38.0" text="7" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="33.0" text="8" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="32.0" text="9" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="10" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="40.0" text="11" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="12" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="13" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="14" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="15" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="16" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="17" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="22.0" text="18" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="19" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="20" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="21" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="22" />
+                                 </children>
+                              </VBox>
+                              <ImageView fitHeight="26.0" fitWidth="640.0" layoutX="6.0" layoutY="3.0">
+                                 <image>
+                                    <Image url="@../../../icons/Screenshot%202026-05-19%20021441.png" />
+                                 </image>
+                              </ImageView>
+                              <TextArea layoutX="23.0" layoutY="27.0" prefHeight="418.0" prefWidth="1107.0" />
+                           </children></AnchorPane>
+                  </content>
+                </Tab>
+                  <Tab text="SecondaryController.java">
+                    <content>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <TextArea prefHeight="448.0" prefWidth="1126.0" />
+                              <VBox layoutY="1.0" prefHeight="444.0" prefWidth="23.0" style="-fx-background-color: #E9E8E2;">
+                                 <children>
+                                    <Label text="  " />
+                                    <Label text="  " />
+                                    <Label alignment="TOP_RIGHT" prefHeight="18.0" prefWidth="36.0" text="1" textAlignment="RIGHT" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="2" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="41.0" text="3" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="4" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="5" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="6" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="38.0" text="7" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="33.0" text="8" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="32.0" text="9" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="10" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="40.0" text="11" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="12" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="13" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="14" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="15" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="16" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="17" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="22.0" text="18" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="19" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="20" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="21" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="22" />
+                                 </children>
+                              </VBox>
+                              <ImageView fitHeight="26.0" fitWidth="640.0" layoutX="6.0" layoutY="3.0">
+                                 <image>
+                                    <Image url="@../../../icons/Screenshot%202026-05-19%20021441.png" />
+                                 </image>
+                              </ImageView>
+                              <TextArea layoutX="23.0" layoutY="27.0" prefHeight="418.0" prefWidth="1107.0" />
+                           </children></AnchorPane>
+                    </content>
+                  </Tab>
+                <Tab text="CalculatorController.java">
+                  <content>
+                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="381.0" prefWidth="1130.0">
+                           <children>
+                              <TextArea layoutX="-5.0" prefHeight="590.0" prefWidth="1134.0" />
+                              <VBox layoutY="1.0" prefHeight="444.0" prefWidth="23.0" style="-fx-background-color: #E9E8E2;">
+                                 <children>
+                                    <Label text="  " />
+                                    <Label text="  " />
+                                    <Label alignment="TOP_RIGHT" prefHeight="18.0" prefWidth="36.0" text="1" textAlignment="RIGHT" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="2" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="41.0" text="3" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="4" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="5" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="34.0" text="6" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="38.0" text="7" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="33.0" text="8" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="32.0" text="9" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="37.0" text="10" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="40.0" text="11" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="12" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="13" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="14" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="24.0" text="15" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="16" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="17" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="22.0" text="18" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="19" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="20" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="23.0" text="21" />
+                                    <Label alignment="CENTER_RIGHT" prefHeight="18.0" prefWidth="21.0" text="22" />
+                                 </children>
+                              </VBox>
+                              <ImageView fitHeight="26.0" fitWidth="640.0" layoutX="6.0" layoutY="3.0">
+                                 <image>
+                                    <Image url="@../../../icons/Screenshot%202026-05-19%20021441.png" />
+                                 </image>
+                              </ImageView>
+                              <TextArea layoutX="23.0" layoutY="27.0" prefHeight="418.0" prefWidth="1107.0" />
+                           </children></AnchorPane>
+                  </content>
+                </Tab>
+              </tabs>
+            </TabPane>
+         </children>
+      </VBox>
+   </center>
+   <bottom>
+      <TextArea prefHeight="150.0" prefWidth="1130.0" text="Output - Run&#10;&#10;&#10;   &#10;  " BorderPane.alignment="CENTER" />
+   </bottom>
+</BorderPane>
